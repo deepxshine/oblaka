@@ -1,0 +1,15 @@
+$TTL    604800
+@       IN      SOA     ns1.labs.itmo.loc. admin.labs.itmo.loc. (
+                         2025101301 ; Serial
+                         604800     ; Refresh
+                         86400      ; Retry
+                         2419200    ; Expire
+                         604800 )   ; Negative Cache TTL
+
+@       IN      NS      ns1.labs.itmo.loc.
+
+ns1     IN      A       192.168.31.113   
+mlflow  IN      A       192.168.31.210    
+
+*.k8s   IN      A       192.168.31.113
+

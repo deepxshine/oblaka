@@ -1,0 +1,5 @@
+zone "labs.itmo.loc" {
+    type master;
+    file "/etc/bind/db.labs.itmo.loc";
+};
+
